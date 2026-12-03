@@ -61,20 +61,4 @@
         </field>
     </record>
 
-    <!-- QWeb template for displaying photo thumbnails in gallery format -->
-    <template id="ordem_servico_photos_attachment_thumbnails">
-        <t t-name="OrdemServicoPhotosAttachmentThumbnails">
-            <div class="row o_photos_thumbnails">
-                <t t-foreach="attachments" t-as="attachment">
-                    <div class="col-2 mb-2">
-                        <a t-attf-href="/web/image/#{attachment.id}?preview=1" class="d-block border rounded" target="_blank">
-                            <img t-attf-src="/web/image/#{attachment.id}?preview=1" t-att-title="attachment.name" alt="Photo" class="d-block w-100"/>
-                        </a>
-                        <small class="text-muted d-block">#{attachment.name}</small>
-                    </div>
-                </t>
-            </div>
-        </t>
-    </template>
-
 </odoo>
